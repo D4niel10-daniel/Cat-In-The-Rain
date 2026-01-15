@@ -8,5 +8,6 @@ left=noone;
 right=noone;
 //vida e morte
 morto=false;
+vida=1;
 //pontos
 pontos=0;
