@@ -13,7 +13,7 @@ vel=0;
 //morto = false
 morto=false
 //resetando o jogo
-room_restart();
+room_goto(rm_game_over);
 };
 if(morto==false)
 {
