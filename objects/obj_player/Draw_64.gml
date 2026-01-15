@@ -1,3 +1,3 @@
 //pontos
 draw_set_font(font);
-draw_text(30,50,pontos);
+draw_text(35,50,pontos);

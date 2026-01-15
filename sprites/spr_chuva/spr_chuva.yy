@@ -1,11 +1,11 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_chuva",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":3,
-  "bbox_left":0,
+  "bbox_left":1,
   "bbox_right":3,
-  "bbox_top":0,
+  "bbox_top":1,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":4,
+  "height":5,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"7d07cc97-da09-4fa5-86f0-8f98ce0dd44d","blendMode":0,"displayName":"default","isLocked":false,"name":"7d07cc97-da09-4fa5-86f0-8f98ce0dd44d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":4,
+  "width":5,
 }

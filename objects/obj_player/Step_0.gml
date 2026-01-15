@@ -7,12 +7,13 @@ if place_meeting(x,y-1,obj_chuva)
 {
 morto=true
 };
-if(morto==true)
+if(morto)
 {
 vel=0;
+//morto = false
+morto=false
 //resetando o jogo
 room_restart();
-instance_create_layer(x,y,"Level",obj_chuva)
 };
 if(morto==false)
 {
