@@ -2,7 +2,7 @@
 velh=0;
 velv=0;
 //velocidades
-vel=.5;
+vel=1;
 //imputs e controles
 left=noone;
 right=noone;
