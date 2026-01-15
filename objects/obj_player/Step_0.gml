@@ -11,7 +11,8 @@ if(morto==true)
 {
 vel=0;
 //resetando o jogo
-room_restart()
+room_restart();
+instance_create_layer(x,y,"Level",obj_chuva)
 };
 if(morto==false)
 {
